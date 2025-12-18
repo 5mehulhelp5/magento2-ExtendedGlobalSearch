@@ -1,0 +1,21 @@
+{
+  "name": "avenyra/module-extended-global-search",
+  "version": "1.0.0",
+  "description": "Magento 2 module to limit the admin global search to configuration only.",
+  "type": "magento2-module",
+  "require": {
+    "magento/framework": "*",
+    "mage-os/module-backend": "2.0.*"
+  },
+  "license": [
+    "MIT"
+  ],
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "Avenyra\\ExtendedGlobalSearch\\": ""
+    }
+  }
+}
