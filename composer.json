@@ -1,10 +1,10 @@
 {
   "name": "avenyra/module-extended-global-search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Magento 2 module to manage admin global search entities through configuration.",
   "type": "magento2-module",
   "require": {
-    "php": "~8.1.0||~8.2.0||~8.3.0",
+    "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
     "magento/framework": "*",
     "avenyra/module-base": "^1.0"
   },
